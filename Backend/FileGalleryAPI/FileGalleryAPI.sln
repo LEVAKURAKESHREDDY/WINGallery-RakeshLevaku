@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FileGalleryAPI", "FileGalleryAPI\FileGalleryAPI.csproj", "{93189E1C-D258-448F-B484-73B7456488DA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "filuploadandgallery.Tests", "filuploadandgallery.Tests\filuploadandgallery.Tests.csproj", "{91A9F853-E233-4463-AC0D-7BCAAD66C02B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{93189E1C-D258-448F-B484-73B7456488DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{93189E1C-D258-448F-B484-73B7456488DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{93189E1C-D258-448F-B484-73B7456488DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{93189E1C-D258-448F-B484-73B7456488DA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{91A9F853-E233-4463-AC0D-7BCAAD66C02B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{91A9F853-E233-4463-AC0D-7BCAAD66C02B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{91A9F853-E233-4463-AC0D-7BCAAD66C02B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{91A9F853-E233-4463-AC0D-7BCAAD66C02B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C39799B9-3F5A-44AB-9886-CAD313A96627}
+	EndGlobalSection
+EndGlobal

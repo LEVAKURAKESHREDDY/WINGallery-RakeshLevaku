@@ -1,0 +1,6 @@
+@FileGalleryAPI_HostAddress = http://localhost:5236
+
+GET {{FileGalleryAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
